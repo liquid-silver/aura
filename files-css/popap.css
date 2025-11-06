@@ -1,0 +1,318 @@
+@import url("styles.css");
+
+/* //////////////////////// popap //////////////////////// */
+/* Стили блока затемнения страницы */
+.popap {
+  width: 100%;
+  height: 100%;
+
+  position: fixed;
+  left: 0;
+  top: 0;
+
+  z-index: 2;
+
+  background-color: rgba(0, 0, 0, 0.7);
+
+  visibility: hidden;
+  opacity: 0;
+
+  transition: all .8s ease 0s;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Видимость Блока затемнения страницы при активном модальном окне */
+.popap.active {
+  opacity: 1;
+  visibility: visible;
+}
+
+.popap.active .popap_body {
+  transform: translate(0, 0);
+  opacity: 1;
+}
+
+.popap_body {
+  width: 40%;
+  max-width: 54.5rem;
+  max-height: 75%;
+  overflow-y: auto;
+  margin: auto;
+  padding: 2.5rem;
+  border-radius: 1rem;
+
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  align-items: center;
+
+  position: relative;
+
+  transform: translate(0, -100%);
+  transition: all .8s ease 0s;
+
+  background-color: var(--white);
+  box-shadow: 0 4px 10px 0 rgba(99, 32, 238, 0.15);
+  opacity: 0;
+}
+
+.popap_body img {
+  width: 100%;
+  height: 240px;
+  object-fit: cover;
+  object-position: center;
+}
+
+.popap_price {
+  /* body-XL-SemiBold */
+  font-family: Montserrat;
+  font-weight: 600;
+  font-size: 40px;
+  line-height: 49px;
+}
+
+.popap_description {
+  /* body-S */
+  font-family: Montserrat;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 20px;
+}
+
+.popap_body .cards {
+  width: 100%;
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.popap_body .card {
+  width: 20rem;
+  padding: 0.5rem 0.5rem;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 0.5rem;
+
+  /* border: 2px solid var(--secondary); */
+  border-radius: 15px;
+}
+
+.popap_body .card img {
+  width: 4rem;
+  height: 4rem;
+  padding: 12px;
+  object-fit: contain;
+  object-position: center;
+}
+
+.popap_body .card p {
+  /* body-S-SemiBold */
+  font-family: Montserrat;
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 20px;
+}
+
+.popap_body .order {
+  /* button-primary-M */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.75rem 3rem;
+  width: fit-content;
+  border-radius: 50px;
+
+  color: var(--white);
+  background-color: var(--primary);
+  border: none;
+
+  font-family: Xolonium;
+  font-size: 20px;
+  line-height: 24px;
+  letter-spacing: 0.02em;
+  text-align: center;
+
+  transition: 0.5s;
+}
+
+.popap_body .order:hover {
+  background: var(--secondary);
+}
+
+.popap_close {
+  /* переопределение стилей кнопок отбраузера */
+  border: 0;
+  background-color: transparent;
+
+  width: 26px;
+  height: 26px;
+
+  background: url(../images/icons/basic/cancel.svg) no-repeat center;
+  filter: invert(84%) sepia(1%) saturate(7282%) hue-rotate(190deg) brightness(75%) contrast(80%);
+  white-space: nowrap;
+  overflow: hidden;
+
+  position: absolute;
+  top: 32px;
+  right: 32px;
+}
+
+.popap_close:hover {
+  filter: invert(10%) sepia(19%) saturate(828%) hue-rotate(193deg) brightness(99%) contrast(90%);
+}
+
+@media (max-width: 1400px) {
+  .popap_body {
+    width: 60%;
+    padding: 2rem;
+    gap: 1.5rem;
+  }
+
+  .popap_body img {
+    height: 180px;
+  }
+
+  .popap_price {
+    /* body-L-SemiBold */
+    font-family: Montserrat;
+    font-weight: 600;
+    font-size: 24px;
+    line-height: 29px;
+  }
+
+  .popap_description {
+    /* body-XS */
+    font-family: Montserrat;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 17px;
+  }
+
+  .popap_body .cards {
+    gap: 1rem;
+  }
+
+  .popap_body .card {
+    width: 14.5rem;
+  }
+
+  .popap_body .card img {
+    width: 3rem;
+    height: 3rem;
+    padding: 8px;
+  }
+
+  .popap_body .card p {
+    /* body-XS-SemiBold */
+    font-family: Montserrat;
+    font-weight: 600;
+    font-size: 14px;
+    line-height: 17px;
+  }
+
+  .popap_body .order {
+    /* button-primary-S */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0.5rem 2.5rem;
+    border-radius: 50px;
+
+    color: var(--white);
+    background-color: var(--primary);
+    border: none;
+
+    font-family: Xolonium;
+    font-size: 16px;
+    line-height: 20px;
+    letter-spacing: 0.02em;
+    text-align: center;
+
+    transition: 0.5s;
+  }
+}
+
+@media (max-width: 800px) {
+  .popap_close {
+    width: 16px;
+    height: 16px;
+    top: 16px;
+    right: 16px;
+  }
+
+  .popap_body {
+    width: 288px;
+    padding: 1rem;
+    gap: 1rem;
+  }
+
+  .popap_body img {
+    height: 120px;
+  }
+
+  .popap_price {
+    /* body-M-SemiBold */
+    font-family: Montserrat;
+    font-weight: 600;
+    font-size: 20px;
+    line-height: 24px;
+  }
+
+  .popap_description {
+    /* body-2XS */
+    font-family: Montserrat;
+    font-weight: 400;
+    font-size: 12px;
+    line-height: 15px;
+  }
+
+  .popap_body .cards {
+    gap: 0.5rem;
+  }
+
+  .popap_body .card {
+    width: 100%;
+  }
+
+  .popap_body .card img {
+    width: 1.8rem;
+    height: 1.8rem;
+    padding: 2px;
+  }
+
+  .popap_body .card p {
+    /* body-2XS-SemiBold */
+    font-family: Montserrat;
+    font-weight: 600;
+    font-size: 12px;
+    line-height: 15px;
+  }
+
+  .popap_body .order {
+    /* button-primary-S */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0.5rem 2.5rem;
+    border-radius: 50px;
+
+    color: var(--white);
+    background-color: var(--primary);
+    border: none;
+
+    font-family: Xolonium;
+    font-size: 16px;
+    line-height: 20px;
+    letter-spacing: 0.02em;
+    text-align: center;
+
+    transition: 0.5s;
+  }
+}
+
+/* хххххххххххххххххххххххх popap хххххххххххххххххххххххх */

@@ -1,0 +1,295 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.picture-task1 {
+    width: 30rem;
+    height: 30rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: white;
+    flex-shrink: 0;
+}
+
+.picture-1 {
+    width: 200px;
+    height: 200px;
+    background-color: white;
+    transition: 0.5s ease;
+
+    position: relative;
+    overflow: hidden;
+    transform: scale(2.4);
+}
+
+@media (max-width: 1400px) {
+    .picture-task1 {
+        width: 15.5rem;
+        height: 15.5rem;
+    }
+
+    .picture-1 {
+        transform: scale(1.24);
+    }
+}
+
+@media (max-width: 800px) {
+    .picture-task1 {
+        width: 18rem;
+        height: 18rem;
+    }
+
+    .picture-1 {
+        transform: scale(1.44);
+    }
+}
+
+.fish-1 {
+    position: absolute;
+    width: 80px;
+    height: 30px;
+    top: 114px;
+    left: 104px;
+}
+
+.fish-2 {
+    position: absolute;
+    width: 80px;
+    height: 30px;
+    top: 70px;
+    left: 150px;
+    transform: rotate(40deg) scale(1.4);
+}
+
+.fish-3 {
+    position: absolute;
+    width: 80px;
+    height: 30px;
+    top: 70px;
+    left: -5px;
+    transform: rotate(170deg) scale(1.3);
+}
+
+.fish {
+    position: relative;
+    width: 80px;
+    height: 30px;
+}
+
+.fish .body {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 60px;
+    height: 100%;
+    border-radius: 50%;
+    background: linear-gradient(90deg, rgba(244, 245, 215, 1) 0%, rgba(227, 186, 51, 1) 100%);
+}
+
+.fish .tail {
+    position: absolute;
+    top: 8%;
+    right: 2%;
+    width: 30px;
+    height: 25px;
+    border-top: 10px solid transparent;
+    border-bottom: 10px solid transparent;
+    border-right: 30px solid rgba(227, 186, 51, 1);
+
+    /* Вычитание овала */
+    mask: radial-gradient(ellipse 16px 30px at calc(50% + 20px) 50%,
+            transparent 49.9%,
+            black 50%);
+    -webkit-mask: radial-gradient(ellipse 16px 30px at calc(50% + 20px) 50%,
+            transparent 49.9%,
+            black 50%);
+}
+
+.fish .eye {
+    position: absolute;
+    top: 11px;
+    left: 7px;
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background-color: #000;
+}
+
+.fish .big-decor {
+    position: absolute;
+    top: 2px;
+    left: 1px;
+    width: 25px;
+    height: 25px;
+    border-radius: 50%;
+    background-color: #CE1F3C;
+
+    /* Вычитание круга + обрезка левой половины */
+    mask: radial-gradient(ellipse 19px 19px at 50% 50%,
+            transparent 49.9%,
+            black 50%),
+        linear-gradient(to right, transparent 50%, black 50%);
+    -webkit-mask: radial-gradient(ellipse 19px 19px at 50% 50%,
+            transparent 49.9%,
+            black 50%),
+        linear-gradient(to right, transparent 50%, black 50%);
+    mask-composite: intersect;
+    -webkit-mask-composite: source-in;
+}
+
+.fish .small-decor-top {
+    position: absolute;
+    top: 0;
+    left: 27px;
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background-color: #CE1F3C;
+
+    /* Вычитание круга + обрезка левой половины */
+    mask: radial-gradient(ellipse 9px 9px at 50% 50%,
+            transparent 49.9%,
+            black 50%),
+        linear-gradient(to right, transparent 50%, black 50%);
+    -webkit-mask: radial-gradient(ellipse 9px 9px at 50% 50%,
+            transparent 49.9%,
+            black 50%),
+        linear-gradient(to right, transparent 50%, black 50%);
+    mask-composite: intersect;
+    -webkit-mask-composite: source-in;
+}
+
+.fish .small-decor-center {
+    position: absolute;
+    top: calc(50% - 6px);
+    left: 30px;
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background-color: #CE1F3C;
+
+    /* Вычитание круга + обрезка левой половины */
+    mask: radial-gradient(ellipse 9px 9px at 50% 50%,
+            transparent 49.9%,
+            black 50%),
+        linear-gradient(to right, transparent 50%, black 50%);
+    -webkit-mask: radial-gradient(ellipse 9px 9px at 50% 50%,
+            transparent 49.9%,
+            black 50%),
+        linear-gradient(to right, transparent 50%, black 50%);
+    mask-composite: intersect;
+    -webkit-mask-composite: source-in;
+}
+
+.fish .small-decor-bottom {
+    position: absolute;
+    bottom: 0;
+    left: 27px;
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background-color: #CE1F3C;
+
+    /* Вычитание круга + обрезка левой половины */
+    mask: radial-gradient(ellipse 9px 9px at 50% 50%,
+            transparent 49.9%,
+            black 50%),
+        linear-gradient(to right, transparent 50%, black 50%);
+    -webkit-mask: radial-gradient(ellipse 9px 9px at 50% 50%,
+            transparent 49.9%,
+            black 50%),
+        linear-gradient(to right, transparent 50%, black 50%);
+    mask-composite: intersect;
+    -webkit-mask-composite: source-in;
+}
+
+.fish .pink {
+    background-color: #B9529F;
+}
+
+.grass {
+    position: absolute;
+    width: 154px;
+    height: 244px;
+    border-radius: 50%;
+    background-color: #7BC143;
+}
+
+.grass-1 {
+    left: 28px;
+    top: 4px;
+
+    /* Вычитание овала */
+    mask: radial-gradient(ellipse 154px 244px at calc(50% + 8px) 50%,
+            transparent 49.9%,
+            black 50%);
+    -webkit-mask: radial-gradient(ellipse 154px 244px at calc(50% + 8px) 50%,
+            transparent 49.9%,
+            black 50%);
+}
+
+.grass-2 {
+    left: 90px;
+    top: 14px;
+
+    /* Вычитание овала */
+    mask: radial-gradient(ellipse 154px 244px at calc(50% + 8px) 50%,
+            transparent 49.9%,
+            black 50%);
+    -webkit-mask: radial-gradient(ellipse 154px 244px at calc(50% + 8px) 50%,
+            transparent 49.9%,
+            black 50%);
+}
+
+.grass-3 {
+    left: 38px;
+    top: 14px;
+
+    /* Вычитание овала */
+    mask: radial-gradient(ellipse 154px 244px at calc(50% - 8px) 50%,
+            transparent 49.9%,
+            black 50%);
+    -webkit-mask: radial-gradient(ellipse 154px 244px at calc(50% - 8px) 50%,
+            transparent 49.9%,
+            black 50%);
+}
+
+.sand {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    display: flex;
+    list-style: none;
+}
+
+.sand li {
+    height: 40px;
+    width: 11px;
+    background-color: #F2AE29;
+}
+
+.sand li:nth-child(even) {
+    background-color: #F7ED40;
+}
+
+.rocks {
+    width: 100%;
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr;
+    list-style: none;
+}
+
+.rocks li {
+    width: auto;
+    height: 12px;
+    background-color: #885F26;
+    border-radius: 50%;
+}

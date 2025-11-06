@@ -1,0 +1,363 @@
+/* Подключение шрифтов */
+@font-face {
+    font-family: Xolonium;
+    src: url(fonts/Xolonium-Regular.otf);
+}
+
+@font-face {
+    font-family: Montserrat;
+    src: url(fonts/Montserrat-VariableFont_wght.ttf);
+}
+
+@font-face {
+    font-family: Michroma;
+    src: url(fonts/Michroma-Regular.ttf);
+}
+
+
+/* typography */
+
+h1 {
+    font-family: Xolonium;
+    font-weight: 500;
+    font-size: 64px;
+    line-height: 77px;
+    letter-spacing: 0.02em;
+    text-align: center;
+}
+
+h2 {
+    font-family: Xolonium;
+    font-weight: 500;
+    font-size: 40px;
+    line-height: 48px;
+}
+
+h3 {
+    font-family: Xolonium;
+    font-weight: 500;
+    font-size: 20px;
+    line-height: 24px;
+}
+
+@media (max-width: 1400px) {
+    h1 {
+        font-size: 39px;
+        line-height: 48px;
+        letter-spacing: 0.015em;
+    }
+
+    h2 {
+        font-size: 24px;
+        line-height: 29px;
+    }
+
+    h3 {
+        font-size: 16px;
+        line-height: 19px;
+    }
+}
+
+@media (max-width: 800px) {
+    h1 {
+        font-size: 24px;
+        line-height: 29px;
+        letter-spacing: 0.01em;
+    }
+
+    h2 {
+        font-size: 20px;
+        line-height: 24px;
+    }
+
+    h3 {
+        font-size: 14px;
+        line-height: 17px;
+    }
+}
+
+.body-XL {
+    font-family: Montserrat;
+    font-weight: 400;
+    font-size: 40px;
+    line-height: 49px;
+}
+
+.body-XL-SemiBold {
+    font-family: Montserrat;
+    font-weight: 600;
+    font-size: 40px;
+    line-height: 49px;
+}
+
+.body-L {
+    font-family: Montserrat;
+    font-weight: 400;
+    font-size: 24px;
+    line-height: 29px;
+}
+
+.body-L-SemiBold {
+    font-family: Montserrat;
+    font-weight: 600;
+    font-size: 24px;
+    line-height: 29px;
+}
+
+.body-M {
+    font-family: Montserrat;
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 24px;
+}
+
+.body-M-SemiBold {
+    font-family: Montserrat;
+    font-weight: 600;
+    font-size: 20px;
+    line-height: 24px;
+}
+
+.body-S {
+    font-family: Montserrat;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 20px;
+}
+
+.body-S-SemiBold {
+    font-family: Montserrat;
+    font-weight: 600;
+    font-size: 16px;
+    line-height: 20px;
+}
+
+.body-XS {
+    font-family: Montserrat;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 17px;
+}
+
+.body-XS-SemiBold {
+    font-family: Montserrat;
+    font-weight: 600;
+    font-size: 14px;
+    line-height: 17px;
+}
+
+.body-2XS {
+    font-family: Montserrat;
+    font-weight: 400;
+    font-size: 12px;
+    line-height: 15px;
+}
+
+.body-2XS-SemiBold {
+    font-family: Montserrat;
+    font-weight: 600;
+    font-size: 12px;
+    line-height: 15px;
+}
+
+.nav-M {
+    font-family: Xolonium;
+    font-size: 16px;
+    line-height: 20px;
+    text-transform: uppercase;
+}
+
+.nav-S {
+    font-family: Xolonium;
+    font-size: 14px;
+    line-height: 17px;
+    text-transform: uppercase;
+}
+
+.SemiBold {
+    font-weight: 600;
+}
+
+.upper {
+  font-variant-position: super;
+}
+
+
+/* Colors */
+:root {
+    --white: #FFFFFF;
+    --black: #000000;
+    --warning: #EE2035;
+
+    --primary: #6320EE;
+    --secondary: #C9A0FF;
+
+    --dark: #222430;
+    --dark-gray: #8E9AAF;
+    --light-gray: #C6CCD7;
+    --light: #F8F3FF;
+}
+
+/* Shadow styles */
+/* black-shadow - 
+box-shadow: 0 0px 25px 0 rgba(0, 0, 0, 0.5); 
+*/
+/* dark-shadow - 
+box-shadow: 0 4px 10px 0 rgba(99, 32, 238, 0.15); 
+*/
+/* light-shadow - 
+box-shadow: 0 4px 10px 0 rgba(201, 160, 255, 0.25); 
+*/
+/* white-shadow - 
+box-shadow: 0 0px 25px 0 rgba(255, 255, 255, 0.5); 
+*/
+
+/* //////////////////////// Стили кнопок //////////////////////// */
+.button-primary-L {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 1rem 4rem;
+    border-radius: 50px;
+
+    color: var(--white);
+    background-color: var(--primary);
+    border: none;
+
+    font-family: Xolonium;
+    font-size: 24px;
+    line-height: 29px;
+    letter-spacing: 0.02em;
+    text-align: center;
+
+    transition: 0.5s;
+}
+
+.button-primary-M {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0.75rem 3rem;
+    border-radius: 50px;
+
+    color: var(--white);
+    background-color: var(--primary);
+    border: none;
+
+    font-family: Xolonium;
+    font-size: 20px;
+    line-height: 24px;
+    letter-spacing: 0.02em;
+    text-align: center;
+
+    transition: 0.5s;
+}
+
+.button-primary-S {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0.5rem 2.5rem;
+    border-radius: 50px;
+
+    color: var(--white);
+    background-color: var(--primary);
+    border: none;
+
+    font-family: Xolonium;
+    font-size: 16px;
+    line-height: 20px;
+    letter-spacing: 0.02em;
+    text-align: center;
+
+    transition: 0.5s;
+}
+
+.button-primary-L:hover,
+.button-primary-M:hover,
+.button-primary-S:hover {
+    background: var(--secondary);
+}
+
+.button-secondary-L {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0.5rem 2.5rem;
+    border-radius: 50px;
+
+    color: var(--primary);
+    background-color: transparent;
+    border: 2px solid var(--primary);
+
+    font-family: Xolonium;
+    font-size: 20px;
+    line-height: 24px;
+    letter-spacing: 0.02em;
+    text-align: center;
+
+    transition: 0.5s;
+}
+
+.button-secondary-M {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0.5rem 2.5rem;
+    border-radius: 50px;
+
+    color: var(--primary);
+    background-color: transparent;
+    border: 2px solid var(--primary);
+
+    font-family: Xolonium;
+    font-size: 16px;
+    line-height: 20px;
+    letter-spacing: 0.02em;
+    text-align: center;
+
+    transition: 0.5s;
+}
+
+.button-secondary-S {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0.5rem 2.5rem;
+    border-radius: 50px;
+
+    color: var(--primary);
+    background-color: transparent;
+    border: 2px solid var(--primary);
+
+    font-family: Xolonium;
+    font-size: 14px;
+    line-height: 17px;
+    letter-spacing: 0.02em;
+    text-align: center;
+
+    transition: 0.5s;
+}
+
+.button-secondary-L:hover,
+.button-secondary-M:hover,
+.button-secondary-S:hover {
+    color: var(--white);
+    background-color: var(--primary);
+}
+
+/* ххххххххххххххххххххххххх Стили кнопок ххххххххххххххххххххххххх */
+
+/* //////////////////////// Стили ссылок //////////////////////// */
+a {
+    color: var(--primary);
+    text-decoration: none;
+    font-family: Montserrat;
+    font-weight: 400;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* ххххххххххххххххххххххххх Стили ссылок ххххххххххххххххххххххххх */

@@ -1,0 +1,262 @@
+@import url("styles.css");
+
+/* //////////////////////// rooms //////////////////////// */
+.rooms {
+  padding-block: 5rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 3.5rem;
+}
+
+.rooms .cards {
+  width: 100%;
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  gap: 2rem 2rem;
+}
+
+.rooms .card {
+  width: 40.25rem;
+  height: 50rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+
+  background-color: var(--white);
+  border-radius: 15px;
+  box-shadow: 0 4px 10px 0 rgba(201, 160, 255, 0.25);
+  padding: 2.5rem;
+}
+
+.rooms .card .info {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.rooms .card .info .head {
+  width: 100%;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.rooms .card .info .head p {
+  /* body-L-SemiBold */
+  font-family: Montserrat;
+  font-weight: 600;
+  font-size: 24px;
+  line-height: 29px;
+  color: var(--primary);
+}
+
+.rooms .card .info .description {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.rooms .card .info .description img {
+  width: 100%;
+  height: auto;
+  border-radius: 5px;
+}
+
+.rooms .card .info .description .metrics {
+  width: 100%;
+  padding-bottom: 1rem;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+}
+
+.rooms .card .info .description .metrics p {
+  /* body-M */
+  font-family: Montserrat;
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 24px;
+  color: var(--primary);
+}
+
+
+
+.rooms .card .info .description .location {
+  display: flex;
+  flex-direction: row;
+  gap: 0.25rem;
+}
+
+.rooms .card .info .description .location .location-icon {
+  width: 1.5rem;
+  height: 1.5rem;
+
+  background: url(../images/icons/basic/location.svg) no-repeat center;
+  background-size: contain;
+  white-space: nowrap;
+  overflow: hidden;
+}
+
+.rooms .card .info .description .location .address {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.rooms .card .info .description .location .address p {
+  /* body-XS */
+  font-family: Montserrat;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 17px;
+}
+
+.rooms .card .info .description p {
+  /* body-S */
+  font-family: Montserrat;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 20px;
+}
+
+.card-button {
+  /* button-secondary-L */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.5rem 2.5rem;
+  width: fit-content;
+  border-radius: 50px;
+
+  color: var(--primary);
+  background-color: transparent;
+  border: 2px solid var(--primary);
+
+  font-family: Xolonium;
+  font-size: 20px;
+  line-height: 24px;
+  letter-spacing: 0.02em;
+  text-align: center;
+
+  transition: 0.5s;
+}
+
+.card-button:hover {
+  color: var(--white);
+  background-color: var(--primary);
+}
+
+
+
+@media (max-width: 1400px) {
+  .rooms {
+    padding-block: 4rem;
+    gap: 2.5rem;
+  }
+
+  .rooms .cards {
+    gap: 1.5rem 1.5rem;
+  }
+
+  .rooms .card {
+    width: 21.75rem;
+    height: 35rem;
+    padding: 1.5rem;
+  }
+
+  .rooms .card .info {
+    gap: 1rem;
+  }
+
+  .rooms .card .info .head p {
+    /* body-S-SemiBold */
+    font-size: 16px;
+    line-height: 20px;
+  }
+
+  .rooms .card .info .description .metrics {
+    padding-bottom: 0;
+  }
+
+  .rooms .card .info .description .metrics p {
+    /* body-XS */
+    font-size: 14px;
+    line-height: 17px;
+  }
+
+  .rooms .card .info .description .location .location-icon {
+    width: 1rem;
+    height: 1rem;
+  }
+
+  .rooms .card .info .description .location .address p {
+    /* body-2XS */
+    font-size: 12px;
+    line-height: 15px;
+  }
+
+  .rooms .card .info .description p {
+    /* body-XS */
+    font-size: 14px;
+    line-height: 17px;
+  }
+
+  .card-button {
+    /* button-secondary-M */
+    font-size: 16px;
+    line-height: 20px;
+  }
+}
+
+@media (max-width: 800px) {
+  .rooms {
+    padding-block: 2.5rem;
+    gap: 1.5rem;
+  }
+
+  .rooms .cards {
+    flex-direction: column;
+    gap: 1rem;
+  }
+
+  .rooms .card {
+    width: 100%;
+    height: fit-content;
+    justify-content: flex-start;
+    gap: 1rem;
+    padding: 1.5rem;
+  }
+
+  .rooms .card .info .head p {
+    /* body-XS-SemiBold */
+    font-size: 14px;
+    line-height: 17px;
+  }
+
+  .rooms .card .info .description .metrics p {
+    /* body-2XS */
+    font-size: 12px;
+    line-height: 15px;
+  }
+
+  .rooms .card .info .description p {
+    /* body-2XS */
+    font-size: 12px;
+    line-height: 15px;
+  }
+
+  .card-button {
+    /* button-secondary-S */
+    width: 100%;
+    font-size: 14px;
+    line-height: 17px;
+  }
+}
+
+/* хххххххххххххххххххххххх rooms хххххххххххххххххххххххх */

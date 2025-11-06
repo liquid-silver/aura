@@ -1,0 +1,601 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AURA: Главная</title>
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+
+    <link rel="stylesheet" href="files-css/main.css">
+    <link rel="stylesheet" href="files-css/hero.css">
+    <link rel="stylesheet" href="files-css/about.css">
+    <link rel="stylesheet" href="files-css/rooms.css">
+    <link rel="stylesheet" href="files-css/events.css">
+    <link rel="stylesheet" href="files-css/advancements.css">
+    <link rel="stylesheet" href="files-css/services.css">
+    <link rel="stylesheet" href="files-css/FAQ.css">
+    <link rel="stylesheet" href="files-css/popap.css">
+    <link rel="stylesheet" href="files-css/reviews.css">
+    <link rel="stylesheet" href="files-css/feedback.css">
+
+    <link rel="stylesheet" href="files-css/task1-style.css">
+    <link rel="stylesheet" href="files-css/task2-style.css">
+
+    <script src="https://api-maps.yandex.ru/3.0/?apikey=a8edb4a4-531f-40a3-aa4a-798158604b36&lang=ru_RU"></script>
+
+</head>
+
+<body>
+    <div class="page-header">
+        <div class="header-contacts">
+            <div class="container">
+                <p>Лофт-пространства в Санкт-Петербурге</p>
+                <div class="telephone">
+                    <a class="tel">+7 812 402 80 28</a>
+                    <p>Принимаем звонки с 8 до 22</p>
+                </div>
+                <div class="icons">
+                    <a href="#"><img src="images/icons/socials/telegram.svg" alt="telegram"></a>
+
+                    <a href="#"><img src="images/icons/socials/whatsapp.svg" alt="whatsapp"></a>
+
+                    <a href="#"><img src="images/icons/socials/vk.svg" alt="vk"></a>
+
+                    <a href="#"><img src="images/icons/socials/instagram.svg" alt="instagram"></a>
+
+                </div>
+            </div>
+        </div>
+        <header id="header">
+            <div class="container">
+                <a href="index.html" class="logo">
+                    <div class="logo-full">
+                        <div class="door-logo">
+                            <div class="door-frame"></div>
+                            <div class="door-left"></div>
+                            <div class="door-right"></div>
+                        </div>
+                        <!-- <div class="pic"></div> -->
+                        <div class="text"></div>
+                    </div>
+                </a>
+
+                <div class="smallmenu" id="main-menu">
+                    <button class="menu-toggle" id="toggle-menu"></button>
+                    <div class="menu-dropdown">
+                        <ul class="nav-menu">
+                            <li><a href="lofts.html">Лофты</a></li>
+                            <li><a href="events.html">Мероприятия</a></li>
+                            <li><a href="my.html">Личный кабинет</a></li>
+                        </ul>
+
+                        <div class="dropdown-contacts">
+                            <div class="dropdown-info">
+                                <div class="logo-full">
+                                    <div class="door-logo">
+                                        <div class="door-frame"></div>
+                                        <div class="door-left"></div>
+                                        <div class="door-right"></div>
+                                    </div>
+                                    <!-- <div class="pic"></div> -->
+                                    <div class="text"></div>
+                                </div>
+                                <p>Лофт-пространства<br>в Санкт-Петербурге</p>
+                            </div>
+                            <div class="telephone">
+                                <a class="tel">+7 812 402 80 28</a>
+                                <p>Принимаем звонки с 8 до 22</p>
+                            </div>
+                            <div class="icons">
+                                <a href="#"><img src="images/icons/socials/telegram.svg" alt="telegram"></a>
+
+                                <a href="#"><img src="images/icons/socials/whatsapp.svg" alt="whatsapp"></a>
+
+                                <a href="#"><img src="images/icons/socials/vk.svg" alt="vk"></a>
+
+                                <a href="#"><img src="images/icons/socials/instagram.svg" alt="instagram"></a>
+
+                            </div>
+                        </div>
+                        <button class="close" id="close-menu"></button>
+                    </div>
+                </div>
+
+                <nav class="menu">
+                    <a href="lofts.html">Лофты</a>
+                    <a href="events.html">Мероприятия</a>
+                </nav>
+
+                <button class="button-secondary-L" onclick="window.location.href='my.html'">Личный кабинет</button>
+                <button class="button-profile" onclick="window.location.href='my.html'"></button>
+            </div>
+        </header>
+    </div>
+
+    <section class="hero">
+        <div class="hero-content">
+            <div class="title">
+                <div class="aura-text">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 411.67 76.56">
+                        <defs>
+                            <style>
+                                .cls-1 {
+                                    fill: #fff;
+                                }
+                            </style>
+                        </defs>
+                        <g id="Layer_2" data-name="Layer 2">
+                            <g id="Layer_1-2" data-name="Layer 1">
+                                <path class="cls-1"
+                                    d="M0,75,43.75,0h12.5L100,75H89.06L79.69,57.81H20.31L10.94,75ZM25,50H75L50,6.25Z" />
+                                <path class="cls-1"
+                                    d="M146,76.56A89.69,89.69,0,0,1,128,75.07q-7.08-1.48-11.06-5.49t-5.57-11.52a98,98,0,0,1-1.58-19.58V0h9.37V38.48a133.4,133.4,0,0,0,.59,13.77A26.58,26.58,0,0,0,121.92,61a10.83,10.83,0,0,0,4.62,4.88,21.21,21.21,0,0,0,7.79,2.1q4.78.48,11.71.49h17.68q7,0,11.74-.49a21.15,21.15,0,0,0,7.77-2.1A10.76,10.76,0,0,0,187.84,61a26.31,26.31,0,0,0,2.2-8.74,133.77,133.77,0,0,0,.58-13.77V0H200V38.48a97.89,97.89,0,0,1-1.59,19.58q-1.59,7.52-5.56,11.52t-11.06,5.49a89.8,89.8,0,0,1-18.07,1.49Z" />
+                                <path class="cls-1"
+                                    d="M216.21,0h50.2a128.29,128.29,0,0,1,17.7,1q6.7,1,10.18,3.37A11.66,11.66,0,0,1,299,10.89a37.73,37.73,0,0,1,1.22,10.5v1.95a32.25,32.25,0,0,1-1.39,10.08,12.85,12.85,0,0,1-5.34,6.84q-4,2.61-11.72,3.69L298.05,75h-9.38l-16-30.37c-.65,0-1.32,0-2,0H225.59V75h-9.38Zm9.38,36.57H267A118.44,118.44,0,0,0,280.2,36a17.52,17.52,0,0,0,7.08-2,6.32,6.32,0,0,0,2.9-4,28.55,28.55,0,0,0,.64-6.69V21.39a24.25,24.25,0,0,0-.88-7.33,6.48,6.48,0,0,0-3.52-4,22.48,22.48,0,0,0-7.86-1.64q-5.22-.36-14-.36h-39Z" />
+                                <path class="cls-1"
+                                    d="M311.67,75,355.42,0h12.5l43.75,75H400.73l-9.37-17.19H332L322.61,75Zm25-25h50l-25-43.75Z" />
+                            </g>
+                        </g>
+                    </svg>
+                </div>
+                <p>Здесь рождается атмосфера</p>
+            </div>
+            <button>Забронировать лофт</button>
+        </div>
+    </section>
+
+    <section class="about">
+        <div class="container about-text">
+            <h1>«AURA» — место для моментов, которые запомнят</h1>
+            <p>Здесь рождаются идеи, проходят яркие события и создаются крутые проекты. Продуманные пространства,
+                естественный свет <br> и никаких шаблонов — только ваша энергия и наши стены.<br><span
+                    class="SemiBold">Заполняйте их историей!</span></p>
+        </div>
+
+        <!-- slider -->
+        <div class="slider-container">
+            <div class="swiper mySwiper">
+                <div class="swiper-wrapper">
+                    <div class="content swiper-slide">
+                        <img src="images/sliders/about/hero2.jpg" alt="Slide 1">
+                    </div>
+                    <div class="content swiper-slide">
+                        <img src="images/sliders/about/hero3.jpg" alt="Slide 2">
+                    </div>
+                    <div class="content swiper-slide">
+                        <img src="images/sliders/about/hero1.jpg" alt="Slide 3">
+                    </div>
+                    <div class="content swiper-slide">
+                        <img src="images/sliders/about/hero4.jpg" alt="Slide 4">
+                    </div>
+                </div>
+                <!-- Навигационные кнопки -->
+                <div class="swiper-button-prev"></div>
+                <div class="swiper-button-next"></div>
+            </div>
+        </div>
+    </section>
+
+    <section class="container">
+
+        <section class="rooms">
+            <h1>Залы на любой вкус</h1>
+            <div class="cards">
+
+            </div>
+            <button class="more" onclick="window.location.href='lofts.html'">Смотреть все</button>
+        </section>
+
+        <section class="events">
+            <h1>Создайте свое идеальное мероприятие</h1>
+            <div class="cards">
+
+            </div>
+        </section>
+
+        <section class="advancements">
+            <h1>Почему клиенты выбирают нас</h1>
+            <div class="cards">
+                <div class="card">
+                    <div class="title">
+                        <img class="icon" src="images/icons/illustration/armchair.svg" alt="armchair">
+                        <h3>Стильный интерьер</h3>
+                    </div>
+                    <p>Фотозона не нужна — каждый уголок лофта выглядит идеально в кадре.</p>
+                </div>
+                <div class="card">
+                    <div class="title">
+                        <img class="icon" src="images/icons/illustration/alcohol.svg" alt="alcohol">
+                        <h3>Можно со своим</h3>
+                    </div>
+                    <p>Не берём пробковый сбор! Приносите любую еду и напитки, а мы предоставим всю необходимую посуду и
+                        барный инвентарь.</p>
+                </div>
+                <div class="card">
+                    <div class="title">
+                        <img class="icon" src="images/icons/illustration/car.svg" alt="car">
+                        <h3>Парковка у дверей</h3>
+                    </div>
+                    <p>Гостевая парковка рядом — гостям не придётся кружить по району.</p>
+                </div>
+                <div class="card">
+                    <div class="title">
+                        <img class="icon" src="images/icons/illustration/handshake.svg" alt="handshake">
+                        <h3>Помощь в организации</h3>
+                    </div>
+                    <p>Наша команда возьмёт на себя все хлопоты: от расстановки мебели до координации мероприятия.</p>
+                </div>
+                <div class="card">
+                    <div class="title">
+                        <img class="icon" src="images/icons/illustration/confetti.svg" alt="confetti">
+                        <h3>Можно шуметь 24/7</h3>
+                    </div>
+                    <p>Нет соседей, нет ограничений. Громкая музыка и веселье до утра — без проблем!</p>
+                </div>
+                <div class="card">
+                    <div class="title">
+                        <img class="icon" src="images/icons/illustration/camera.svg" alt="camera">
+                        <h3>Виртуальный 3D-тур</h3>
+                    </div>
+                    <p>Просмотрите лофт онлайн перед бронированием — никаких неожиданностей.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="services">
+            <h1>Задания</h1>
+            <div class="cards">
+                <div class="card">
+                    <div class="picture-task1">
+                        <div class="picture-1">
+                            <div class="fish-1">
+                                <div class="fish">
+                                    <div class="tail"></div>
+                                    <div class="body"></div>
+                                    <div class="eye"></div>
+                                    <div class="big-decor"></div>
+                                    <div class="small-decor-top"></div>
+                                    <div class="small-decor-center"></div>
+                                    <div class="small-decor-bottom"></div>
+                                </div>
+                            </div>
+                            <div class="fish-2">
+                                <div class="fish">
+                                    <div class="tail"></div>
+                                    <div class="body"></div>
+                                    <div class="eye"></div>
+                                    <div class="big-decor"></div>
+                                    <div class="small-decor-top"></div>
+                                    <div class="small-decor-center"></div>
+                                    <div class="small-decor-bottom"></div>
+                                </div>
+                            </div>
+                            <div class="grass grass-1"></div>
+                            <div class="grass grass-2"></div>
+                            <div class="grass grass-3"></div>
+                            <div class="fish-3">
+                                <div class="fish">
+                                    <div class="tail"></div>
+                                    <div class="body"></div>
+                                    <div class="eye"></div>
+                                    <div class="big-decor pink"></div>
+                                    <div class="small-decor-top pink"></div>
+                                    <div class="small-decor-center pink"></div>
+                                    <div class="small-decor-bottom pink"></div>
+                                </div>
+                            </div>
+                            <ul class="sand">
+                                <li></li>
+                                <li></li>
+                                <li></li>
+                                <li></li>
+                                <li></li>
+                                <li></li>
+                                <li></li>
+                                <li></li>
+                                <li></li>
+                                <li></li>
+                                <li></li>
+                                <li></li>
+                                <li></li>
+                                <li></li>
+                                <li></li>
+                                <li></li>
+                                <li></li>
+                                <li></li>
+                                <li></li>
+                            </ul>
+                            <ul class="rocks">
+                                <li></li>
+                                <li></li>
+                                <li></li>
+                                <li></li>
+                                <li></li>
+                                <li></li>
+                                <li></li>
+                                <li></li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="text">
+                        <h2>Задание 1</h2>
+                        <div class="line"></div>
+                        <p>Рисунок CSS: Вариант 2<br>Создать рисунки, с помощью стилевой таблицы pic.css. Базовый размер
+                            200х200px.<br>Рисунок разместить в части Content на странице своего сайта (сайт на данном
+                            этапе может быть недоделанным).</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="picture-task2">
+                        <div class="picture-2">
+                            <div class="bg">
+                                <h1 class="text1">Пора отдыхать</h1>
+                                <h1 class="text2">Отдохнули(</h1>
+                                <div class="tree"></div>
+                                <div class="fox"></div>
+                                <div class="cloud-1"></div>
+                                <div class="cloud-2"></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="text">
+                        <h2>Задание 2</h2>
+                        <div class="line"></div>
+                        <p>Flexbox-ролик. Без JS: Вариант 4<br>Создать компонент анимированного ролика с базовым
+                            размером 200х200 px. Изображения прилагаются в архиве.</p>
+                    </div>
+                </div>
+            </div>
+            <button class="more" onclick="window.location.href='zadanie_js/index.html'">Задание 3: Аудиторная работа. Основы кода JS</button>
+            <button class="more" onclick="window.location.href='dom-test/index.html'">Задание 4: DOM-Тест</button>
+        </section>
+
+        <section class="FAQ">
+            <h1>Часто задаваемые вопросы</h1>
+            <div class="cards"></div>
+            <!-- Аккордион с несколькими открытыми областями (Checkbox) -->
+            <section class="accordion">
+
+                <div class="tab">
+                    <input type="checkbox" name="accordion-1" id="cb1">
+                    <label for="cb1" class="tab__label">
+                        <h3>Можно ли посмотреть лофт перед бронированием?</h3>
+                    </label>
+                    <div class="tab__content">
+                        <p>Да, можно! <br><br> Только необходимо заранее согласовать с нами дату и время, чтобы когда Вы
+                            пришли, зал был свободен и администратор мог его показать.<br><br>Звоните нам: <a>+7 (812)
+                                402 80 28</a></p>
+                    </div>
+                </div>
+
+                <div class="tab">
+                    <input type="checkbox" name="accordion-1" id="cb2">
+                    <label for="cb2" class="tab__label">
+                        <h3>Как можно провести время в лофте?</h3>
+                    </label>
+                    <div class="tab__content">
+                        <p>Кино, караоке, интерактивные и танцевальные игры. Не нужно ждать очередей, не нужно
+                            стесняться посторонних людей. Друзья начнут петь, танцевать, прыгать на диванах. Появится
+                            особенная атмосфера уюта, которая сблизит каждого. На выбор более 50 дополнительных услуг:
+                            фотограф, фокусник, музыканты, шоу-артисты, а также готовые развлекательные программы.</p>
+                    </div>
+                </div>
+
+                <div class="tab">
+                    <input type="checkbox" name="accordion-1" id="cb3">
+                    <label for="cb3" class="tab__label">
+                        <h3>Можно ли принести с собой еду и напитки?</h3>
+                    </label>
+                    <div class="tab__content">
+                        <p>Да, вы можете принести с собой еду и напитки бесплатно при бронировании пакетного
+                            предложения. При аренде у нас есть сервисный сбор 1000 р.<br><br>Мы предоставляем всю
+                            необходимую посуду для мероприятия: бокалы, порционные тарелки и блюда, приборы. И конечно
+                            НИКАКОГО пластика!<br><br>Так же в наличии у нас есть скатерти, тканевые салфетки и многое
+                            другое, что может понадобиться для оформления праздничного стола!</p>
+                    </div>
+                </div>
+
+                <div class="tab">
+                    <input type="checkbox" name="accordion-1" id="cb4">
+                    <label for="cb4" class="tab__label">
+                        <h3>Поможет ли нам кто-то с мероприятием?</h3>
+                    </label>
+                    <div class="tab__content">
+                        <p>От первого звонка до окончания мероприятия, с вами будет личный администратор, который будет
+                            помогать по любому вопросу.<br><br>После бронирования с вами свяжется ваш личный
+                            администратор - он расскажет подробнее про организацию, уточнит у вас все детали и пожелания
+                            и поможет вам по всем вопросам.<br><br>Также в день мероприятия он будет с вами - на месте
+                            ответит на все вопросы, поможет и сделает всё, чтобы вечер прошел отлично!</p>
+                    </div>
+                </div>
+
+                <div class="tab">
+                    <input type="checkbox" name="accordion-1" id="cb5">
+                    <label for="cb5" class="tab__label">
+                        <h3>Нужно ли вносить предоплату?</h3>
+                    </label>
+                    <div class="tab__content">
+                        <p>Да, для подтверждения брони требуется предоплата. Предоплата вносится в полном объеме</p>
+                    </div>
+                </div>
+
+                <div class="tab">
+                    <input type="checkbox" name="accordion-1" id="cb6">
+                    <label for="cb6" class="tab__label">
+                        <h3>Можно ли продлить время аренды во время мероприятия?</h3>
+                    </label>
+                    <div class="tab__content">
+                        <p>Да, если помещение свободно после вашего времени, вы можете продлить аренду. Уточняйте у
+                            администратора.</p>
+                    </div>
+                </div>
+
+            </section>
+        </section>
+
+    </section>
+
+    <!-- Модальное окно -->
+    <div class="popap">
+        <div class="popap_body">
+
+            <h2 id="popap_name"></h2>
+
+            <img id="popap_img">
+
+            <p class="popap_price">5000 ₽</p>
+
+            <p class="popap_description">Lorem ipsum, dolor sit amet consectetur adipisicing elit. Inventore laboriosam
+                ex voluptatem ut quam explicabo ullam. Enim, rerum voluptas! Quos at quia est! Sit quasi eos autem odio
+                laudantium. Recusandae!</p>
+
+            <div class="cards">
+                <div class="card">
+                    <img src="images/icons/illustration/cake.svg" alt="cake">
+                    <p>Праздничный торт</p>
+                </div>
+                <div class="card">
+                    <img src="images/icons/illustration/balloon.svg" alt="balloon">
+                    <p>Шарики, конфетти и другие украшения</p>
+                </div>
+            </div>
+
+            <!-- Элемент, чтобы закрыть модальное окно -->
+            <button class="popap_close"></button>
+
+            <button class="order">Оформить заказ</button>
+        </div>
+    </div>
+
+    <section class="reviews">
+        <h1>Отзывы клиентов</h1>
+        <!-- slider -->
+        <div class="slider-container">
+            <div class="swiper reviews-Swiper">
+                <div class="swiper-wrapper">
+                    <div class="content swiper-slide">
+                        <img src="images/sliders/reviews/photo1.jpg" alt="Slide 1">
+                    </div>
+                    <div class="content swiper-slide">
+                        <img src="images/sliders/reviews/photo2.jpg" alt="Slide 2">
+                    </div>
+                    <div class="content swiper-slide">
+                        <img src="images/sliders/reviews/photo3.jpg" alt="Slide 3">
+                    </div>
+                    <div class="content swiper-slide">
+                        <img src="images/sliders/reviews/photo4.jpg" alt="Slide 4">
+                    </div>
+                    <div class="content swiper-slide">
+                        <img src="images/sliders/reviews/photo5.jpg" alt="Slide 5">
+                    </div>
+                </div>
+                <div class="slider-nav">
+                    <!-- Навигационные кнопки -->
+                    <div class="swiper-button-prev"></div>
+                    <div class="swiper-button-next"></div>
+                </div>
+                <div class="swiper-pagination"></div>
+            </div>
+        </div>
+    </section>
+
+    <section class="feedback">
+        <h1>Свяжитесь с нами</h1>
+
+        <div class="contain">
+            <form>
+                <div class="small-input">
+                    <p>Ваш телефон</p>
+                    <input class="small-text-input" type="text" placeholder="+7 (999) 999-99-99">
+                </div>
+                <div class="small-input">
+                    <p>Как к вам обращаться?</p>
+                    <input class="small-text-input" type="text" placeholder="Введите ваше имя">
+                </div>
+                <div class="large-input">
+                    <textarea class="large-text-input" placeholder="Комментарий или вопрос"></textarea>
+                </div>
+                <input class="form-btn" type="button" value="Отправить">
+            </form>
+            <div class="telephone">
+                <a class="tel">+7 812 402 80 28</a>
+                <p>Принимаем звонки с 8 до 22</p>
+            </div>
+        </div>
+
+        <div id="map" class="map"></div>
+    </section>
+
+    <div class="page-footer">
+        <footer>
+            <div class="info">
+                <div class="logo-schedule">
+                    <div class="logo-full">
+                        <div class="pic"></div>
+                        <div class="text"></div>
+                    </div>
+                    <div class="schedule">
+                        <p>Время работы:</p>
+                        <div class="time">
+                            <p><span class="SemiBold">Пн-Чт</br>Пт-Сб</br>Вс</span></p>
+                            <p>с 15:00 до 03:00</br>с 12:00 до 06:00</br>с 12:00 до 03:00</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="contacts-socials">
+                    <div class="contacts">
+                        <div class="email">
+                            <p>Эл. почта:</p>
+                            <a>info@aura.ru</a>
+                        </div>
+                        <div class="telephone">
+                            <p>Телефон:</p>
+                            <a>+7 812 402 80 28</a>
+                        </div>
+                    </div>
+                    <div class="socials">
+                        <p>Социальные сети:</p>
+                        <div class="icons">
+                            <a href="#"><img src="images/icons/socials/telegram.svg" alt="telegram"></a>
+
+                            <a href="#"><img src="images/icons/socials/whatsapp.svg" alt="whatsapp"></a>
+
+                            <a href="#"><img src="images/icons/socials/vk.svg" alt="vk"></a>
+
+                            <a href="#"><img src="images/icons/socials/instagram.svg" alt="instagram"></a>
+
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+            <div class="policy-rights">
+                <div class="policy">
+                    <p>Договор публичной оферты</p>
+                    <p>Политика конфиденциальности</p>
+                </div>
+                <p>&copy; Aura</p>
+            </div>
+        </footer>
+    </div>
+
+    <!-- Скрипт для работы шапки -->
+    <script src="files-js/header-scripts.js"></script>
+
+    <!-- Скрипт для работы карточек лофтов и мероприятий -->
+    <script src="files-js/lofts-data.js"></script>
+    <script src="files-js/events-data.js"></script>
+    <script src="files-js/home-scripts.js"></script>
+
+    <!-- Cкрипт для работы яндекс карт -->
+    <script src="files-js/map-script.js"></script>
+
+    <!-- slider -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="files-js/slider-script.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AURA: Лофты</title>
+
+    <link rel="stylesheet" href="files-css/main.css">
+    <link rel="stylesheet" href="files-css/room-catalog.css">
+    <link rel="stylesheet" href="files-css/services.css">
+    <link rel="stylesheet" href="files-css/feedback.css">
+
+    <script src="https://api-maps.yandex.ru/3.0/?apikey=a8edb4a4-531f-40a3-aa4a-798158604b36&lang=ru_RU"></script>
+
+</head>
+
+<body>
+    <div class="page-header">
+        <div class="header-contacts">
+            <div class="container">
+                <p>Лофт-пространства в Санкт-Петербурге</p>
+                <div class="telephone">
+                    <a class="tel">+7 812 402 80 28</a>
+                    <p>Принимаем звонки с 8 до 22</p>
+                </div>
+                <div class="icons">
+                    <a href="#"><img src="images/icons/socials/telegram.svg" alt="telegram"></a>
+
+                    <a href="#"><img src="images/icons/socials/whatsapp.svg" alt="whatsapp"></a>
+
+                    <a href="#"><img src="images/icons/socials/vk.svg" alt="vk"></a>
+
+                    <a href="#"><img src="images/icons/socials/instagram.svg" alt="instagram"></a>
+
+                </div>
+            </div>
+        </div>
+        <header id="header">
+            <div class="container">
+                <a href="index.html" class="logo">
+                    <div class="logo-full">
+                        <div class="door-logo">
+                            <div class="door-frame"></div>
+                            <div class="door-left"></div>
+                            <div class="door-right"></div>
+                        </div>
+                        <!-- <div class="pic"></div> -->
+                        <div class="text"></div>
+                    </div>
+                </a>
+
+                <div class="smallmenu" id="main-menu">
+                    <button class="menu-toggle" id="toggle-menu"></button>
+                    <div class="menu-dropdown">
+                        <ul class="nav-menu">
+                            <li><a href="lofts.html">Лофты</a></li>
+                            <li><a href="events.html">Мероприятия</a></li>
+                            <li><a href="my.html">Личный кабинет</a></li>
+                        </ul>
+
+                        <div class="dropdown-contacts">
+                            <div class="dropdown-info">
+                                <div class="logo-full">
+                                    <div class="door-logo">
+                                        <div class="door-frame"></div>
+                                        <div class="door-left"></div>
+                                        <div class="door-right"></div>
+                                    </div>
+                                    <!-- <div class="pic"></div> -->
+                                    <div class="text"></div>
+                                </div>
+                                <p>Лофт-пространства<br>в Санкт-Петербурге</p>
+                            </div>
+                            <div class="telephone">
+                                <a class="tel">+7 812 402 80 28</a>
+                                <p>Принимаем звонки с 8 до 22</p>
+                            </div>
+                            <div class="icons">
+                                <a href="#"><img src="images/icons/socials/telegram.svg" alt="telegram"></a>
+
+                                <a href="#"><img src="images/icons/socials/whatsapp.svg" alt="whatsapp"></a>
+
+                                <a href="#"><img src="images/icons/socials/vk.svg" alt="vk"></a>
+
+                                <a href="#"><img src="images/icons/socials/instagram.svg" alt="instagram"></a>
+
+                            </div>
+                        </div>
+                        <button class="close" id="close-menu"></button>
+                    </div>
+                </div>
+
+                <nav class="menu">
+                    <a href="lofts.html">Лофты</a>
+                    <a href="events.html">Мероприятия</a>
+                </nav>
+
+                <button class="button-secondary-L" onclick="window.location.href='my.html'">Личный кабинет</button>
+                <button class="button-profile" onclick="window.location.href='my.html'"></button>
+            </div>
+        </header>
+    </div>
+
+    <section class="container">
+        <section class="room-catalog">
+            <h1>Каталог лофт-пространств</h1>
+            <div class="flex-1-2">
+                <div class="constraint">
+                    <div class="search-box">
+                        <div class="search-icon"></div>
+                        <input type="text" id="loft-search" placeholder="Поиск по названию...">
+                    </div>
+
+                    <div class="sorting">
+                        <h2>Сортировка</h2>
+                        <div class="custom-select">
+                            <select id="sort-select">
+                                <option value="popularity">По популярности</option>
+                                <option value="price-asc">По цене (возрастание)</option>
+                                <option value="price-desc">По цене (убывание)</option>
+                                <option value="capacity-asc">По вместимости (возрастание)</option>
+                                <option value="capacity-desc">По вместимости (убывание)</option>
+                                <option value="area-asc">По площади (возрастание)</option>
+                                <option value="area-desc">По площади (убывание)</option>
+                                <option value="name-asc">По названию (А-Я)</option>
+                                <option value="name-desc">По названию (Я-А)</option>
+                            </select>
+                            <div class="select-arrow"></div>
+                        </div>
+                    </div>
+
+                    <div class="filters">
+                        <h2>Фильтры</h2>
+                        <!-- Цена -->
+                        <div class="filter-group">
+                            <h3>Цена в час, ₽</h3>
+                            <div class="range-slider" id="price-slider">
+                                <div class="slider-track"></div>
+                                <input type="range" class="slider-min" id="price-min">
+                                <input type="range" class="slider-max" id="price-max">
+                            </div>
+                            <div class="range-values">
+                                <span id="price-min-value"></span>
+                                <span id="price-max-value"></span>
+                            </div>
+                        </div>
+
+                        <!-- Вместимость -->
+                        <div class="filter-group">
+                            <h3>Вместимость, чел</h3>
+                            <div class="range-slider" id="capacity-slider">
+                                <div class="slider-track"></div>
+                                <input type="range" class="slider-min" id="capacity-min">
+                                <input type="range" class="slider-max" id="capacity-max">
+                            </div>
+                            <div class="range-values">
+                                <span id="capacity-min-value"></span>
+                                <span id="capacity-max-value"></span>
+                            </div>
+                        </div>
+
+                        <!-- Площадь -->
+                        <div class="filter-group">
+                            <h3>Площадь, м<span class="upper">2</span></h3>
+                            <div class="range-slider" id="area-slider">
+                                <div class="slider-track"></div>
+                                <input type="range" class="slider-min" id="area-min">
+                                <input type="range" class="slider-max" id="area-max">
+                            </div>
+                            <div class="range-values">
+                                <span id="area-min-value"></span>
+                                <span id="area-max-value"></span>
+                            </div>
+                        </div>
+                        <!-- Метро -->
+                        <div class="filter-group">
+                            <h3>Метро</h3>
+                            <div class="checkbox-list" id="metro-filters"></div>
+                        </div>
+                    </div>
+                    <button id="cancel">Сбросить</button>
+                </div>
+
+                <div class="cards"></div>
+            </div>
+        </section>
+
+        <section class="services">
+            <h1>Дополнительные услуги</h1>
+            <div class="cards">
+                <div class="card">
+                    <img src="images/services/catering.jpg" alt="catering">
+                    <div class="text">
+                        <h2>Кейтеринг</h2>
+                        <div class="line"></div>
+                        <p>Превратите ваш праздник в гастрономическое наслаждение! Наши повара приготовят изысканные
+                            блюда, сочные закуски и аппетитные десерты, а профессиональная команда сервиса позаботится о
+                            безупречной подаче. Вкусная еда, красивая подача и внимание к деталям – чтобы ваши гости
+                            были в восторге от каждого кусочка.</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="images/services/photographer.jpg" alt="photographer">
+                    <div class="text">
+                        <h2>Фотограф<br>и видеосъемка</h2>
+                        <div class="line"></div>
+                        <p>Запечатлейте самые яркие моменты праздника в динамичных кадрах и трогательных фотографиях!
+                            Наши профессионалы ловят искренние эмоции, создавая живую историю вашего события. Готовые
+                            фото и видео – это не просто картинки, а теплые воспоминания, которые будут радовать вас
+                            долгие годы.</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="images/services/host.jpg" alt="host">
+                    <div class="text">
+                        <h2>Ведущий и аниматоры</h2>
+                        <div class="line"></div>
+                        <p>Праздник без ведущего – как танец без музыки! Наши харизматичные ведущие и зажигательные
+                            аниматоры наполнят мероприятие энергией, шутками и играми. Дети будут в восторге от
+                            интерактивных развлечений, а взрослые – от непринужденной атмосферы и классного настроения.
+                        </p>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="images/services/pinata.jpg" alt="pinata">
+                    <div class="text">
+                        <h2>Пиньята</h2>
+                        <div class="line"></div>
+                        <p>Взрыв эмоций, море смеха и сладкий сюрприз в финале! Наши яркие пиньяты – это не просто
+                            развлечение, а кульминация любого праздника. Выбирайте дизайн, наполняйте конфетами или
+                            игрушками – и наблюдайте, как восторгу гостей нет предела!</p>
+                    </div>
+                </div>
+            </div>
+            <button class="more">Смотреть все</button>
+        </section>
+    </section>
+
+    <section class="feedback">
+        <h1>Свяжитесь с нами</h1>
+
+        <div class="contain">
+            <form>
+                <div class="small-input">
+                    <p>Ваш телефон</p>
+                    <input class="small-text-input" type="text" placeholder="+7 (999) 999-99-99">
+                </div>
+                <div class="small-input">
+                    <p>Как к вам обращаться?</p>
+                    <input class="small-text-input" type="text" placeholder="Введите ваше имя">
+                </div>
+                <div class="large-input">
+                    <textarea class="large-text-input" placeholder="Комментарий или вопрос"></textarea>
+                </div>
+                <input class="form-btn" type="button" value="Отправить">
+            </form>
+            <div class="telephone">
+                <a class="tel">+7 812 402 80 28</a>
+                <p>Принимаем звонки с 8 до 22</p>
+            </div>
+        </div>
+
+        <div id="map" class="map"></div>
+    </section>
+
+    <div class="page-footer">
+        <footer>
+            <div class="info">
+                <div class="logo-schedule">
+                    <div class="logo-full">
+                        <div class="pic"></div>
+                        <div class="text"></div>
+                    </div>
+                    <div class="schedule">
+                        <p>Время работы:</p>
+                        <div class="time">
+                            <p><span class="SemiBold">Пн-Чт</br>Пт-Сб</br>Вс</span></p>
+                            <p>с 15:00 до 03:00</br>с 12:00 до 06:00</br>с 12:00 до 03:00</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="contacts-socials">
+                    <div class="contacts">
+                        <div class="email">
+                            <p>Эл. почта:</p>
+                            <a>info@aura.ru</a>
+                        </div>
+                        <div class="telephone">
+                            <p>Телефон:</p>
+                            <a>+7 812 402 80 28</a>
+                        </div>
+                    </div>
+                    <div class="socials">
+                        <p>Социальные сети:</p>
+                        <div class="icons">
+                            <a href="#"><img src="images/icons/socials/telegram.svg" alt="telegram"></a>
+
+                            <a href="#"><img src="images/icons/socials/whatsapp.svg" alt="whatsapp"></a>
+
+                            <a href="#"><img src="images/icons/socials/vk.svg" alt="vk"></a>
+
+                            <a href="#"><img src="images/icons/socials/instagram.svg" alt="instagram"></a>
+
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+            <div class="policy-rights">
+                <div class="policy">
+                    <p>Договор публичной оферты</p>
+                    <p>Политика конфиденциальности</p>
+                </div>
+                <p>&copy; Aura</p>
+            </div>
+        </footer>
+    </div>
+
+    <!-- Скрипт для работы каталога -->
+    <script src="files-js/lofts-data.js"></script>
+
+    <!-- Скрипт для работы шапки -->
+    <script src="files-js/header-scripts.js"></script>
+
+    <!-- Cкрипт для работы яндекс карт -->
+    <script src="files-js/map-script.js"></script>
+
+</body>
+
+</html>

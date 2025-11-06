@@ -1,0 +1,137 @@
+@import url("styles.css");
+
+/* //////////////////////// services //////////////////////// */
+.services {
+  display: flex;
+  flex-direction: column;
+  padding-block: 5rem;
+  gap: 4rem;
+  align-items: center;
+}
+
+.services .cards {
+  width: 100%;
+  padding-inline: 5.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 3rem;
+}
+
+.services .card {
+  display: flex;
+  flex-direction: row;
+  gap: 1.5rem;
+  align-items: center;
+
+  background-color: var(--white);
+  box-shadow: 0 4px 10px 0 rgba(201, 160, 255, 0.25);
+}
+
+.services .card:nth-child(even) {
+  flex-direction: row-reverse;
+}
+
+.services .card:hover {
+  transform: scale(1.05);
+}
+
+.services .card img {
+  width: 30rem;
+  height: 30rem;
+  object-fit: cover;
+  object-position: center;
+}
+
+.services .card .text {
+  width: auto;
+  padding-inline: 4rem;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.services .card .text p {
+  /* body-S */
+  font-family: Montserrat;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 20px;
+}
+
+.services .card .text .line {
+  width: 12.5rem;
+  height: 3px;
+  border-radius: 15px;
+  background-color: var(--primary);
+}
+
+@media (max-width: 1400px) {
+  .services {
+    padding-block: 4rem;
+    gap: 3rem;
+  }
+
+  .services .cards {
+    padding-inline: 0;
+    gap: 2rem;
+  }
+
+  .services .card img {
+    width: 15.5rem;
+    height: 15.5rem;
+  }
+
+  .services .card .text {
+    padding-inline: 2rem;
+    gap: 1.25rem;
+  }
+
+  .services .card .text p {
+    /* body-XS */
+    font-size: 14px;
+    line-height: 17px;
+  }
+}
+
+@media (max-width: 800px) {
+  .services {
+    padding-block: 1.5rem;
+    gap: 1.5rem;
+  }
+
+  .services .card {
+    flex-direction: column;
+    gap: 0;
+  }
+
+  .services .card:nth-child(even) {
+    flex-direction: column;
+  }
+
+  .services .card img {
+    width: 18rem;
+    height: 18rem;
+  }
+
+  .services .card .text {
+    align-items: center;
+    padding: 1rem;
+    gap: 1rem;
+  }
+
+  .services .card .text h2 {
+    text-align: center;
+  }
+
+  .services .card .text p {
+    /* body-2XS */
+    font-size: 12px;
+    line-height: 15px;
+  }
+
+  .services .card .text .line {
+    height: 2px;
+  }
+}
+
+/* хххххххххххххххххххххххх services хххххххххххххххххххххххх */

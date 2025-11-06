@@ -1,0 +1,74 @@
+.door-logo {
+    width: 42px; /* Базовый размер */
+    height: 44px;
+    position: relative;
+    cursor: pointer;
+    --door-scale: 0.5; /* Переменная для масштабирования */
+}
+
+/* Очень толстый П-образный проем цвета primary */
+.door-frame {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    border: calc(8px * var(--door-scale)) solid var(--primary);
+    border-bottom: none;
+    border-radius: calc(12px * var(--door-scale)) calc(12px * var(--door-scale)) 0 0;
+    background: transparent;
+}
+
+/* Распашные двери */
+.door-left, .door-right {
+    position: absolute;
+    bottom: calc(5px * var(--door-scale));
+    width: calc(50% - 10px * var(--door-scale));
+    height: calc(100% - 16px * var(--door-scale));
+    background: var(--primary);
+    transition: transform 0.5s ease;
+    border: calc(2px * var(--door-scale)) solid var(--white);
+    box-sizing: border-box;
+    transform-style: preserve-3d;
+}
+
+.door-left {
+    left: calc(10px * var(--door-scale));
+    border-radius: calc(4px * var(--door-scale));
+    transform-origin: left center; /* Распахивается от левого края */
+}
+
+.door-right {
+    right: calc(10px * var(--door-scale));
+    border-radius: calc(4px * var(--door-scale));
+    transform-origin: right center; /* Распахивается от правого края */
+}
+
+/* Ручки для дверей */
+.door-left::after, .door-right::after {
+    content: '';
+    position: absolute;
+    top: 50%;
+    width: calc(6px * var(--door-scale));
+    height: calc(20px * var(--door-scale));
+    background: var(--white);
+    border-radius: calc(1px * var(--door-scale));
+    transition: transform 0.3s ease;
+}
+
+.door-left::after {
+    right: calc(4px * var(--door-scale));
+}
+
+.door-right::after {
+    left: calc(4px * var(--door-scale));
+}
+
+/* Чуть-чуть распахиваем внутрь при наведении */
+.door-logo:hover .door-left {
+    transform: rotateY(30deg); /* Вращаем внутрь */
+}
+
+.door-logo:hover .door-right {
+    transform: rotateY(-30deg); /* Вращаем внутрь */
+}

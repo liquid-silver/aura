@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Тест: Ругательства</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <div class="content" id="main-content">
+            <!-- Секция выбора вопроса -->
+            <div id="questions-section">
+                <div class="section-header">
+                    <h2 class="section-title">Выбор вопроса</h2>
+                    <div class="stats" id="stats">Правильных ответов: 0 из 0</div>
+                </div>
+                <div class="questions-grid" id="questions-container">
+
+                </div>
+            </div>
+
+            <!-- Секция ответа на вопрос -->
+            <div id="question-section" style="display: none;">
+                <div class="section-header">
+                    <h2 class="section-title">Вопрос</h2>
+                    <div class="stats" id="question-stats">Правильных ответов: 0 из 0</div>
+                </div>
+                <div class="question-container">
+                    <div class="answers-row" id="answers-container">
+
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="modal" id="answer-modal">
+            <div class="modal-content">
+                <span class="close-modal" id="close-modal">&times;</span>
+                <div class="modal-question" id="modal-question"></div>
+                <div class="modal-answer" id="modal-answer"></div>
+                <div class="explanation" id="modal-explanation"></div>
+            </div>
+        </div>
+    </div>
+
+    <script src="data.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>

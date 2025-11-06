@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AURA: Личный кабинет</title>
+
+    <link rel="stylesheet" href="files-css/main.css">
+    <link rel="stylesheet" href="files-css/my.css">
+    <link rel="stylesheet" href="files-css/feedback.css">
+
+    <script src="https://api-maps.yandex.ru/3.0/?apikey=a8edb4a4-531f-40a3-aa4a-798158604b36&lang=ru_RU"></script>
+
+</head>
+
+<body>
+    <div class="page-header">
+        <div class="header-contacts">
+            <div class="container">
+                <p>Лофт-пространства в Санкт-Петербурге</p>
+                <div class="telephone">
+                    <a class="tel">+7 812 402 80 28</a>
+                    <p>Принимаем звонки с 8 до 22</p>
+                </div>
+                <div class="icons">
+                    <a href="#"><img src="images/icons/socials/telegram.svg" alt="telegram"></a>
+
+                    <a href="#"><img src="images/icons/socials/whatsapp.svg" alt="whatsapp"></a>
+
+                    <a href="#"><img src="images/icons/socials/vk.svg" alt="vk"></a>
+
+                    <a href="#"><img src="images/icons/socials/instagram.svg" alt="instagram"></a>
+
+                </div>
+            </div>
+        </div>
+        <header id="header">
+            <div class="container">
+                <a href="index.html" class="logo">
+                    <div class="logo-full">
+                        <div class="door-logo">
+                            <div class="door-frame"></div>
+                            <div class="door-left"></div>
+                            <div class="door-right"></div>
+                        </div>
+                        <!-- <div class="pic"></div> -->
+                        <div class="text"></div>
+                    </div>
+                </a>
+
+                <div class="smallmenu" id="main-menu">
+                    <button class="menu-toggle" id="toggle-menu"></button>
+                    <div class="menu-dropdown">
+                        <ul class="nav-menu">
+                            <li><a href="lofts.html">Лофты</a></li>
+                            <li><a href="events.html">Мероприятия</a></li>
+                            <li><a href="my.html">Личный кабинет</a></li>
+                        </ul>
+
+                        <div class="dropdown-contacts">
+                            <div class="dropdown-info">
+                                <div class="logo-full">
+                                    <div class="door-logo">
+                                        <div class="door-frame"></div>
+                                        <div class="door-left"></div>
+                                        <div class="door-right"></div>
+                                    </div>
+                                    <!-- <div class="pic"></div> -->
+                                    <div class="text"></div>
+                                </div>
+                                <p>Лофт-пространства<br>в Санкт-Петербурге</p>
+                            </div>
+                            <div class="telephone">
+                                <a class="tel">+7 812 402 80 28</a>
+                                <p>Принимаем звонки с 8 до 22</p>
+                            </div>
+                            <div class="icons">
+                                <a href="#"><img src="images/icons/socials/telegram.svg" alt="telegram"></a>
+
+                                <a href="#"><img src="images/icons/socials/whatsapp.svg" alt="whatsapp"></a>
+
+                                <a href="#"><img src="images/icons/socials/vk.svg" alt="vk"></a>
+
+                                <a href="#"><img src="images/icons/socials/instagram.svg" alt="instagram"></a>
+
+                            </div>
+                        </div>
+                        <button class="close" id="close-menu"></button>
+                    </div>
+                </div>
+
+                <nav class="menu">
+                    <a href="lofts.html">Лофты</a>
+                    <a href="events.html">Мероприятия</a>
+                </nav>
+
+                <button class="button-secondary-L" onclick="window.location.href='my.html'">Личный кабинет</button>
+                <button class="button-profile" onclick="window.location.href='my.html'"></button>
+            </div>
+        </header>
+    </div>
+
+    <section class="container">
+        <section class="user-profile">
+            <div class="line"></div>
+            <div class="box">
+                <div class="main-data">
+                    <div class="photo"></div>
+                    <div class="info">
+                        <p class="fullname"></p>
+                        <div class="user-contacts">
+                            <p><span class="SemiBold">Телефон:</span> <span class="phone-value"></span></p>
+                            <p><span class="SemiBold">Почта:</span> <span class="email-value"></span></p>
+                            <p><span class="SemiBold">Дата рождения:</span> <span class="birthdate-value"></span></p>
+                        </div>
+                        <a href="#" class="edit-info">Изменить информацию о себе</a>
+                    </div>
+                </div>
+                <a href="#" class="logout">Выйти из профиля</a>
+            </div>
+            <div class="line"></div>
+        </section>
+
+        <!-- <section class="orders"></section> -->
+        <!-- <section class="favourites"></section> -->
+    </section>
+
+    <section class="feedback">
+        <h1>Свяжитесь с нами</h1>
+
+        <div class="contain">
+            <form>
+                <div class="small-input">
+                    <p>Ваш телефон</p>
+                    <input class="small-text-input" type="text" placeholder="+7 (999) 999-99-99">
+                </div>
+                <div class="small-input">
+                    <p>Как к вам обращаться?</p>
+                    <input class="small-text-input" type="text" placeholder="Введите ваше имя">
+                </div>
+                <div class="large-input">
+                    <textarea class="large-text-input" placeholder="Комментарий или вопрос"></textarea>
+                </div>
+                <input class="form-btn" type="button" value="Отправить">
+            </form>
+            <div class="telephone">
+                <a class="tel">+7 812 402 80 28</a>
+                <p>Принимаем звонки с 8 до 22</p>
+            </div>
+        </div>
+
+        <div id="map" class="map"></div>
+    </section>
+
+    <div class="page-footer">
+        <footer>
+            <div class="info">
+                <div class="logo-schedule">
+                    <div class="logo-full">
+                        <div class="pic"></div>
+                        <div class="text"></div>
+                    </div>
+                    <div class="schedule">
+                        <p>Время работы:</p>
+                        <div class="time">
+                            <p><span class="SemiBold">Пн-Чт</br>Пт-Сб</br>Вс</span></p>
+                            <p>с 15:00 до 03:00</br>с 12:00 до 06:00</br>с 12:00 до 03:00</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="contacts-socials">
+                    <div class="contacts">
+                        <div class="email">
+                            <p>Эл. почта:</p>
+                            <a>info@aura.ru</a>
+                        </div>
+                        <div class="telephone">
+                            <p>Телефон:</p>
+                            <a>+7 812 402 80 28</a>
+                        </div>
+                    </div>
+                    <div class="socials">
+                        <p>Социальные сети:</p>
+                        <div class="icons">
+                            <a href="#"><img src="images/icons/socials/telegram.svg" alt="telegram"></a>
+
+                            <a href="#"><img src="images/icons/socials/whatsapp.svg" alt="whatsapp"></a>
+
+                            <a href="#"><img src="images/icons/socials/vk.svg" alt="vk"></a>
+
+                            <a href="#"><img src="images/icons/socials/instagram.svg" alt="instagram"></a>
+
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+            <div class="policy-rights">
+                <div class="policy">
+                    <p>Договор публичной оферты</p>
+                    <p>Политика конфиденциальности</p>
+                </div>
+                <p>&copy; Aura</p>
+            </div>
+        </footer>
+    </div>
+
+    <!-- Скрипт для загрузки данных о пользователе -->
+    <script src="files-js/my-data.js"></script>
+
+    <!-- Скрипт для работы шапки -->
+    <script src="files-js/header-scripts.js"></script>
+
+    <!-- Cкрипт для работы яндекс карт -->
+    <script src="files-js/map-script.js"></script>
+
+</body>
+
+</html>

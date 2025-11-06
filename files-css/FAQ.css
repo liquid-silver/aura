@@ -1,0 +1,149 @@
+@import url("styles.css");
+
+/* //////////////////////// FAQ //////////////////////// */
+.FAQ {
+  display: flex;
+  flex-direction: column;
+  padding-block: 5rem;
+  gap: 3.5rem;
+  align-items: center;
+}
+
+.accordion {
+  width: 54.5rem;
+
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+
+  overflow: hidden;
+}
+
+.accordion .tab {
+  width: 100%;
+  padding: 2rem 2.5rem;
+
+  display: flex;
+  flex-direction: column;
+
+  background-color: var(--white);
+  border-radius: 15px;
+  box-shadow: 0 4px 10px 0 rgba(201, 160, 255, 0.25);
+}
+
+/* убрать checkbox */
+.tab input {
+  position: absolute;
+  opacity: 0;
+  z-index: -1;
+}
+
+
+.tab__label {
+  display: flex;
+  justify-content: space-between;
+  cursor: pointer;
+}
+
+.tab__label h3 {
+  max-width: 48rem;
+}
+
+/* стрелка-указатель: символ Unicode */
+.tab__label::after {
+  content: "";
+  width: 1.5rem;
+  height: 1.5rem;
+  background: url(../images/icons/basic/accordeon_arrow.svg) no-repeat center;
+  background-size: cover;
+  filter: invert(10%) sepia(19%) saturate(828%) hue-rotate(193deg) brightness(99%) contrast(90%);
+}
+
+.tab__label:hover::after {
+  filter: invert(23%) sepia(88%) saturate(2290%) hue-rotate(248deg) brightness(89%) contrast(116%);
+}
+
+/* Область контента невыбранного таба */
+.tab__content {
+  max-height: 0;
+  overflow: hidden;
+  transition: .3s;
+}
+
+/* Раскрытие (увеличение высоты) области контента выбранного таба */
+/* 1 ~ 2- элемент 2 будет следовать за селектором 1 "где-то там потом" */
+.tab input:checked~.tab__content {
+  max-height: 10rem;
+}
+
+/* Поворот стрелки-указателя */
+/* 1 + 2 - элемент 2 будет следовать(не вложен!) СРАЗУ за селектором 1 */
+.tab input:checked+.tab__label::after {
+  transform: rotate(-180deg);
+}
+
+.tab__content p {
+  padding-top: 1.5rem;
+  /* body-S */
+  font-family: Montserrat;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 20px;
+}
+
+@media (max-width: 1400px) {
+  .FAQ {
+    padding-block: 4rem;
+    gap: 2.5rem;
+  }
+
+  .accordion {
+    width: 100%;
+  }
+
+  .accordion .tab {
+    padding: 1.5rem 2.5rem;
+  }
+
+  .tab__label h3 {
+    max-width: 38.5rem;
+  }
+
+  .tab__content p {
+    /* body-XS */
+    font-size: 14px;
+    line-height: 17px;
+  }
+}
+
+@media (max-width: 800px) {
+  .FAQ {
+    padding-block: 2.5rem;
+    gap: 1.5rem;
+  }
+
+  .accordion {
+    gap: 1rem;
+  }
+
+  .accordion .tab {
+    padding: 1.5rem 1rem;
+  }
+
+  .tab__label h3 {
+    max-width: 15rem;
+  }
+
+  .tab__label::after {
+    width: 1rem;
+    height: 1rem;
+  }
+
+  .tab__content p {
+    /* body-2XS */
+    font-size: 12px;
+    line-height: 15px;
+  }
+}
+
+/* хххххххххххххххххххххххх FAQ хххххххххххххххххххххххх */

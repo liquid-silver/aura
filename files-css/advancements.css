@@ -1,0 +1,131 @@
+@import url("styles.css");
+
+/* //////////////////////// advancements //////////////////////// */
+.advancements {
+  width: 100%;
+  padding-block: 6rem;
+  display: flex;
+  flex-direction: column;
+  gap: 3.5rem;
+}
+
+.advancements .cards {
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  row-gap: 2rem;
+  column-gap: 1.5rem;
+}
+
+.advancements .card {
+  padding-block: 3.5rem;
+  height: 17.5rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.5rem;
+
+  background-color: var(--white);
+  border-radius: 15px;
+  box-shadow: 0 4px 10px 0 rgba(201, 160, 255, 0.25);
+}
+
+.advancements .card .title {
+  width: 22.5rem;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.advancements .card .title .icon {
+  width: 4rem;
+  height: 4rem;
+  padding: 0.75rem;
+}
+
+.advancements .card:nth-last-child(-n+2) .title .icon {
+  padding: 1rem;
+}
+
+.advancements .card p {
+  /* body-S */
+  font-family: Montserrat;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 20px;
+  padding-inline: 2.5rem;
+}
+
+@media (max-width: 1400px) {
+  .advancements {
+    padding-block: 4rem;
+    gap: 2rem;
+  }
+
+  .advancements .cards {
+    grid-template-columns: repeat(2, 1fr);
+    row-gap: 1.5rem;
+  }
+
+  .advancements .card {
+    padding: 2rem 1.5rem;
+    height: 12.25rem;
+    align-items: flex-start;
+    gap: 1.5rem;
+  }
+
+  .advancements .card .title {
+    width: fit-content;
+  }
+
+  .advancements .card .title .icon {
+    width: 3rem;
+    height: 3rem;
+    padding: 0.5rem;
+  }
+
+  .advancements .card:nth-last-child(-n+2) .title .icon {
+    padding: 0.75rem;
+  }
+
+  .advancements .card p {
+    /* body-XS */
+    font-size: 14px;
+    line-height: 17px;
+    padding-inline: 0;
+  }
+}
+
+@media (max-width: 800px) {
+  .advancements {
+    padding-block: 2.5rem;
+    gap: 1rem;
+  }
+
+  .advancements .cards {
+    grid-template-columns: repeat(1, 1fr);
+    row-gap: 1rem;
+  }
+
+  .advancements .card {
+    padding: 1.5rem 1rem;
+    height: fit-content;
+    align-items: center;
+    gap: 1rem;
+  }
+
+  .advancements .card .title {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .advancements .card p {
+    /* body-2XS */
+    font-size: 12px;
+    line-height: 15px;
+    text-align: center;
+  }
+}
+
+/* хххххххххххххххххххххххх advancements хххххххххххххххххххххххх */
